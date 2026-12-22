@@ -4,7 +4,8 @@ Writes one sharp line (149 characters, inside the 1-180
 gate) to /output/entry.txt, committing to a side with no
 hedging: AI stocks win the next 12 months because they sell
 the shovels, the power contracts and the earnings, while
-Bitcoin only sells the story of selling shovels.
+Bitcoin only sells the story of selling shovels. Revised
+after a local run: one side, no hedge, 149 characters.
 """
 
 import os
